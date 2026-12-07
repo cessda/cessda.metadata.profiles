@@ -50,12 +50,12 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_6 http://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_6 https://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: System-required information - nearly always "ddi:codebook:2_6
-                http://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd"</r:Content>
+                https://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd"</r:Content>
             <r:Content>CMM_Mapping: 11.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -178,7 +178,7 @@ ________________________________________________________________________________
             <r:Content>Usage: If AuthEnty is a person, the organisational affiliation of that
                 person</r:Content>
             <r:Content>CDC_UI_Label: Creator</r:Content>
-            <r:Content>CMM_Mapping: 1.1.7.1/1.1.7.2</r:Content>
+            <r:Content>CMM_Mapping: 1.1.7.2</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
@@ -188,7 +188,7 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@personalID" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@agentIdentifier" isRequired="false">
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
@@ -204,7 +204,7 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@typeOfPersonalID" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@typeOfAgentIdentifier" isRequired="false">
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
@@ -217,6 +217,91 @@ ________________________________________________________________________________
             <r:Content><![CDATA[
 			<Constraints>
 				<OptionalNodeConstraint/>
+			</Constraints>
+			]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@isPersistentIdentifier" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Optional</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
+            <r:Content>Usage: This boolean attribute confirms whether the identifier is a PID.
+                Use "true" for PID and "false" for other identifiers.</r:Content>
+            <r:Content>CDC_UI_Label: Creator</r:Content>
+            <r:Content>CMM_Mapping: 2.4.1</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+			<Constraints>
+				<OptionalNodeConstraint/>
+			</Constraints>
+			]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Optional</r:Content>
+            <r:Content>ElementType: Content element</r:Content>
+            <r:Content>ElementRepeatable: Yes</r:Content>
+            <r:Content>Usage: The PID of the affiliation of the principal investigator/creator e.g.
+                033003e23 (ROR). Please note, that ExtLink is deprecated but it must be used because
+                there is no other field for the PID of the affiliation.</r:Content>
+            <r:Content>CDC_UI_Label: Creator</r:Content>
+            <r:Content>CMM_Mapping: None</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+			<Constraints>
+				<OptionalNodeConstraint/>
+			</Constraints>
+			]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink/@URI" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Mandatory if '..../ddi:AuthEnty/ddi:ExtLink' element is present.</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
+            <r:Content>Usage: The URL of the PID. Please note, that the URI attribute is mandatory for the
+                ExtLink element due to the DDI-C specification.</r:Content>
+            <r:Content>CDC_UI_Label: Creator</r:Content>
+            <r:Content>CMM_Mapping: None</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+            <Constraints>
+                <MandatoryNodeIfParentPresentConstraint/>
+            </Constraints>
+            ]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink/@role" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Recommended</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
+            <r:Content>Usage: The role of the PID. The attribute value must be "affiliation-PID"</r:Content>
+            <r:Content>CMM_Mapping: None</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+			<Constraints>
+				<RecommendedNodeConstraint/>
+			</Constraints>
+			]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink/@title" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Recommended</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
+            <r:Content>Usage: The type of the PID. If the PID is documented, the type of the PID
+                should be documented, too.</r:Content>
+            <r:Content>CDC_UI_Label: Creator</r:Content>
+            <r:Content>CMM_Mapping: 2.4.1/None</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+			<Constraints>
+				<RecommendedNodeConstraint/>
 			</Constraints>
 			]]></r:Content>
         </pr:Instructions>
@@ -451,8 +536,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended if 'keyword' element is present</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: Source of keywords - ELSST is recommended but other vocabularies can
-                be referenced.</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. If possible, use "ELSST"
+                (regardless of language) but other vocabularies are also permitted.</r:Content>
             <r:Content>CDC_UI_Label: Keywords (if ELSST)</r:Content>
             <r:Content>CMM_Mapping: 1.2.3.2</r:Content>
         </r:Description>
@@ -468,8 +553,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Optional but note that if vocab=”ELSST”, then
-                use “https://elsst.cessda.eu/id/” here.</r:Content>
+            <r:Content>Usage: Optional but note that if vocab=”ELSST”, then
+                use “https://elsst.cessda.eu/id/” here.</r:Content>
             <r:Content>CMM_Mapping: 1.2.3.4</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -503,8 +588,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: name of the vocabulary. If possible, use "CESSDA Topic Classification"
-                (regardless of language) but other vocabularies are permitted.</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. If possible, use "CESSDA Topic Classification" (regardless of language)
+                but other vocabularies are also permitted.</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -519,7 +604,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:TopicClassification:4.2 or
                 https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.4</r:Content>
         </r:Description>
@@ -639,12 +725,13 @@ ________________________________________________________________________________
     <!--****************************************************************************************-->
     <!--ANALYSIS UNIT-->
     <!--****************************************************************************************-->
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Contains the Analysis Unit CV item in the local language.</r:Content>
+            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>Usage: Contains the Analysis Unit CV item in the local language. If multiple different concept terms are needed,
+                the parent element should be repeated.</r:Content>
             <r:Content>CDC_UI_Label: Analysis unit</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.2</r:Content>
         </r:Description>
@@ -656,15 +743,13 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
-            <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Analysis Unit Controlled Vocabulary "Code value" that is the same across
-                languages. e.g if the "anlyUnit" element is 'Kotitalous' for Finnish, the "concept"
-                element is 'Household'. See example at
-                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit.</r:Content>
+                languages. E.g if the 'ddi:anlyUnit/ddi:concept' element is 'Kotitalous' for Finnish, the value of this attribute is
+				'Household'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit .</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -694,8 +779,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/2.1.3?languageVersion=en-2.1.3 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit:2.1.3 or
+                https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/1.0.0?languageVersion=en-1.0.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -771,12 +857,13 @@ ________________________________________________________________________________
     <!--****************************************************************************************-->
     <!--TIME DIMENSION-->
     <!--****************************************************************************************-->
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Contains the Time Method CV item in the local language</r:Content>
+            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>Usage: Contains the Time Method CV item in the local language. If multiple different concept terms are needed,
+                the parent element should be repeated.</r:Content>
             <r:Content>CDC_UI_Label: Time dimension</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.2</r:Content>
         </r:Description>
@@ -788,14 +875,13 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
-            <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Time Method Controlled Vocabulary "Code value" that is the same across
-                languages. e.g if the 'timeMeth' element is 'Pitkittäisaineisto' for Finnish, the
-                'concept' element is 'Longitudinal'. See example at
+                languages. E.g if the 'ddi:timeMeth/ddi:concept' element is 'Pitkittäisaineisto' for Finnish, the value
+                of this attribute is 'Longitudinal'. See example at
                 https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:TimeMethod</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.1</r:Content>
         </r:Description>
@@ -826,8 +912,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2.3?languageVersion=en-1.2.3 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:TimeMethod:1.2.3 or
+                https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2.0?languageVersion=en-1.2.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -846,8 +933,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Contains the Sampling Procedure CV item in the local language and/or a
-                freetext description in the local language</r:Content>
+            <r:Content>Usage: Contains the Sampling Procedure freetext description in the local language</r:Content>
             <r:Content>CDC_UI_Label: Sampling procedure</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.2</r:Content>
         </r:Description>
@@ -861,12 +947,29 @@ ________________________________________________________________________________
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept" isRequired="false">
         <r:Description>
-            <r:Content>Required: Recommended</r:Content>
+            <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>Usage: Contains the Sampling Procedure CV item in the local language. If multiple different concept terms are
+                needed, the parent element should be repeated.</r:Content>
+            <r:Content>CDC_UI_Label: Sampling procedure</r:Content>
+            <r:Content>CMM_Mapping: 1.3.6.2.2</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+			<Constraints>
+				<OptionalNodeConstraint/>
+			</Constraints>
+			]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Recommended</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Sampling Procedure Controlled Vocabulary "Code value" that is the same
-                across languages. e.g if the 'sampProc' element is 'Todennäköisyysotanta' for
-                Finnish, the 'concept' element is 'Probability'. See example at
+                across languages. E.g if the 'ddi:sampProc/ddi:concept' element is 'Todennäköisyysotanta' for
+                Finnish, the value of this attribute is 'Probability'. See example at
                 https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:SamplingProcedure </r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.1</r:Content>
         </r:Description>
@@ -898,8 +1001,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/2.0.1?languageVersion=en-2.0.1 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:SamplingProcedure:2.0.2 or
+                https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/1.1.0?languageVersion=en-1.1.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -913,13 +1017,13 @@ ________________________________________________________________________________
     <!--****************************************************************************************-->
     <!--DATA COLLECTION METHOD-->
     <!--****************************************************************************************-->
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Contains the Mode of Collection CV item in the local
-                language.</r:Content>
+            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>Usage: Contains the Mode of Collection CV item in the local language. If multiple different concept terms are
+                needed, the parent element should be repeated.</r:Content>
             <r:Content>CDC_UI_Label: Data collection mode</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.2</r:Content>
         </r:Description>
@@ -931,15 +1035,13 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
-            <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Mode of Collection Controlled Vocabulary "Code value" that is the same
-                across languages. e.g if the 'collMode' element is 'Haastattelu' for Finnish, the
-                'concept' element is 'Interview'. See example at
-                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection </r:Content>
+                across languages. e.g if the 'ddi:collMode/ddi:concept' element is 'Haastattelu' for Finnish, the value of this attribute
+				is  'Interview'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection </r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -970,8 +1072,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/5.0.0?languageVersion=en-5.0.0 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection:5.0.1 or
+                https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/3.0.0?languageVersion=en-3.0.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1047,13 +1150,29 @@ ________________________________________________________________________________
     <!--****************************************************************************************-->
     <!--FILE DESCRIPTIONS-->
     <!--****************************************************************************************-->
-    <pr:Used xpath="/ddi:codeBook/ddi:fileDscr/ddi:fileTxt/ddi:fileName" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:fileDscr/ddi:fileTxt/ddi:fileCitation/ddi:titlStmt/ddi:titl" isRequired="false">
+        <r:Description>
+            <r:Content>Required: Mandatory if '..../ddi:fileCitation' element is present.</r:Content>
+            <r:Content>ElementType: Content element</r:Content>
+            <r:Content>ElementRepeatable: No</r:Content>
+            <r:Content>Usage: Due to the DDI Specification, the mandatory title of the file</r:Content>
+            <r:Content>CMM_Mapping: 4.2.2</r:Content>
+        </r:Description>
+        <pr:Instructions>
+            <r:Content><![CDATA[
+            <Constraints>
+                <MandatoryNodeIfParentPresentConstraint/>
+            </Constraints>
+            ]]></r:Content>
+        </pr:Instructions>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:fileDscr/ddi:fileTxt/ddi:fileCitation/ddi:prodStmt/ddi:language/@languageCode" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
-            <r:Content>ElementType: Content element</r:Content>
-            <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Language-specific name of file </r:Content>
-            <r:Content>CMM_Mapping: 4.2.2</r:Content>
+            <r:Content>ElementType: Attribute</r:Content>
+            <r:Content>Usage: Language(s) of data files. ISO 639-1 codes are strongly encouraged to be used. </r:Content>
+            <r:Content>CDC_UI_Label: Language of data file(s).</r:Content>
+            <r:Content>CMM_Mapping: 4.2.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[

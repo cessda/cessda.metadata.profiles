@@ -50,12 +50,12 @@ ________________________________________________________________________________
 			]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_5 http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_5 https://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: System-required information - nearly always "ddi:codebook:2_5
-                http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd"</r:Content>
+                https://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd"</r:Content>
             <r:Content>CMM_Mapping: 11.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -178,7 +178,7 @@ ________________________________________________________________________________
             <r:Content>Usage: If AuthEnty is a person, the organisational affiliation of that
                 person</r:Content>
             <r:Content>CDC_UI_Label: Creator</r:Content>
-            <r:Content>CMM_Mapping: 1.1.7.1/1.1.7.2</r:Content>
+            <r:Content>CMM_Mapping: 1.1.7.2</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
@@ -248,7 +248,7 @@ ________________________________________________________________________________
             <r:Content>Usage: The type of the PID. If the PID is documented, the type of the PID
 			    should be documented, too.</r:Content>
             <r:Content>CDC_UI_Label: Creator</r:Content>
-            <r:Content>CMM_Mapping: 2.4.1</r:Content>
+            <r:Content>CMM_Mapping: 2.4.1/None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
@@ -488,8 +488,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended if 'keyword' element is present</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: Source of keywords - ELSST is recommended but other vocabularies can
-                be referenced.</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. If possible, use "ELSST"
+                (regardless of language) but other vocabularies are also permitted.</r:Content>
             <r:Content>CDC_UI_Label: Keywords (if ELSST)</r:Content>
             <r:Content>CMM_Mapping: 1.2.3.2</r:Content>
         </r:Description>
@@ -505,9 +505,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Optional but note that if vocab=”ELSST”, then
-                use “https://elsst.cessda.eu/id/” here.</r:Content>
-            <r:Content>CMM_Mapping: 1.2.3.4</r:Content>
+            <r:Content>Usage: Optional but note that if vocab=”ELSST”, then
+                use “https://elsst.cessda.eu/id/” here.</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
@@ -540,8 +539,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: name of the vocabulary. If possible, use "CESSDA Topic Classification"
-                (regardless of language) but other vocabularies are permitted.</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. If possible, use "CESSDA Topic Classification" (regardless of language)
+                but other vocabularies are also permitted.</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -556,7 +555,8 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:TopicClassification:4.2 or
                 https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.4</r:Content>
         </r:Description>
@@ -731,8 +731,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/2.1.3?languageVersion=en-2.1.3 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit:2.1.3 or
+                https://vocabularies.cessda.eu/v2/vocabularies/AnalysisUnit/1.0.0?languageVersion=en-1.0.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -863,8 +864,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2.3?languageVersion=en-1.2.3 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:TimeMethod:1.2.3 or
+                https://vocabularies.cessda.eu/v2/vocabularies/TimeMethod/1.2.0?languageVersion=en-1.2.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -935,8 +937,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/2.0.1?languageVersion=en-2.0.1 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g.
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:SamplingProcedure:2.0.2 or
+                https://vocabularies.cessda.eu/v2/vocabularies/SamplingProcedure/1.1.0?languageVersion=en-1.1.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1007,8 +1010,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The Canonical URL of the CV version that is being used e.g.
-                https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/5.0.0?languageVersion=en-5.0.0 .</r:Content>
+            <r:Content>Usage: The URL of the CV version that is being used e.g
+                https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection:5.0.1 or
+                https://vocabularies.cessda.eu/v2/vocabularies/ModeOfCollection/3.0.0?languageVersion=en-3.0.0 .</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.5</r:Content>
         </r:Description>
         <pr:Instructions>
