@@ -33,12 +33,12 @@ ________________________________________________________________________________
     <!--ROOT ELEMENT-->
     <!--****************************************************************************************-->
     <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation"
-        defaultValue="ddi:codebook:2_5 http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
+        defaultValue="ddi:codebook:2_5 https://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: System-required information - nearly always
-			    "ddi:codebook:2_5 http://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd"
+			    "ddi:codebook:2_5 https://www.ddialliance.org/Specification/DDI-Codebook/2.5/XMLSchema/codebook.xsd"
 			</r:Content>
             <r:Content>CMM_Mapping: 11.2.1</r:Content>
         </r:Description>
@@ -60,7 +60,7 @@ ________________________________________________________________________________
             <r:Content>ElementRepeatable: No</r:Content>
             <r:Content>Usage: Title of the Study. If additional titles are required in other
                 languages, use the parTitl element</r:Content>
-            <r:Content>EQB_UI_Label: Study title</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.3</r:Content>
         </r:Description>
     </pr:Used>
@@ -81,7 +81,7 @@ ________________________________________________________________________________
             <r:Content>Usage: Title of the Study in additional languages other than the 'titl'
                 element. It is preferable to include this element to hold an English version of the
                 title if the 'titl' element is not in English.</r:Content>
-            <r:Content>EQB_UI_Label: Study title</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -117,7 +117,7 @@ ________________________________________________________________________________
                 the PID and for the study/archival number given by the SP. These two cases have
                 different specifications. IDNo in the sense of study number is optional. PID is
                 mandatory</r:Content>
-            <r:Content>EQB_UI_Label: Study number / PID</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.10.4/1.1.2</r:Content>
         </r:Description>
     </pr:Used>
@@ -146,7 +146,7 @@ ________________________________________________________________________________
                 IDNo for a Persistent Identifer, value should be one of
                 https://vocabularies.cessda.eu/vocabulary/CessdaPersistentIdentifierTypes i.e. ARK
                 or DOI or Handle or URN </r:Content>
-            <r:Content>EQB_UI_Label: Study number / PID</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.10.4.1/1.1.2.1</r:Content>
         </r:Description>
     </pr:Used>
@@ -173,7 +173,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: This is the document the metadata refers to, i.e. the URL of the study
                 description page at the SP website.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.10.5</r:Content>
         </r:Description>
     </pr:Used>
@@ -186,7 +186,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Principal investigator Person OR Institution</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.7.1/1.1.7.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -220,7 +220,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: If AuthEnty is a person, the organisational affiliation of that
                 person</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.7.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -239,7 +239,7 @@ ________________________________________________________________________________
             <r:Content>Usage: The persistent identifier (PID) of the principal investigator/creator or
 			    the PID of the affiliation of the principal investigator/creator e.g.
 				0000-0002-7668-5427 (ORCID) or 033003e23 (ROR)</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 2.4/None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -256,7 +256,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The URL of the PID. Please note, that the URI attribute is mandatory for the
 			    ExtLink element due to the DDI-C specification.</r:Content>
-	        <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 2.4.2/None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -290,7 +290,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type of the PID. If the PID is documented, the type of the PID
 			    should be documented, too.</r:Content>
-            <r:Content>EQB_UI_Label: Creator</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 2.4.1/None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -310,7 +310,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Agency which provided the funding.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.6.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -349,7 +349,7 @@ ________________________________________________________________________________
                 Indicate the appropriate agency using the "agency" attribute.
                 If different funding agencies sponsored different stages of the production process,
                 use the "role" attribute to distinguish the grant numbers.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.6.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -381,7 +381,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Agency which provided the funding.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.6.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -403,7 +403,7 @@ ________________________________________________________________________________
             <r:Content>Usage: The element should contain the name of the organisation who has
                 published the metadata for the harvested study description. This is usually the
                 SP.</r:Content>
-            <r:Content>EQB_UI_Label: Publisher</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.1.8</r:Content>
         </r:Description>
     </pr:Used>
@@ -422,6 +422,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Abbreviated form of the Publisher name e.g. 'UKDA' for 'UK Data
                 Archive'</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 3.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -440,7 +441,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: URI to the series description page in the SPs web page</r:Content>
-            <r:Content>EQB_UI_Label: Series</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -473,7 +474,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The name of the series.</r:Content>
-            <r:Content>EQB_UI_Label: Series</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -506,7 +507,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The description of the series.</r:Content>
-            <r:Content>EQB_UI_Label: Series</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -542,7 +543,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Keyword for the study in the local language.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.2.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -575,7 +576,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The name of the used vocabulary. If possible, use "ELSST"
                 (regardless of language) but other vocabularies are also permitted.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.2.3.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -610,7 +611,7 @@ ________________________________________________________________________________
             <r:Content>Usage: Subject classifcation term for the study in the local language. Use
                 descriptive terms from https://vocabularies.cessda.eu/vocabulary/TopicClassification
                 if possible but other vocabularies are permitted.</r:Content>
-            <r:Content>EQB_UI_Label: Topics</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -645,6 +646,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The name of the used vocabulary. If possible, use "CESSDA Topic Classification"
                 (regardless of language) but other vocabularies are also permitted.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -683,7 +685,7 @@ ________________________________________________________________________________
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: This is the free text expression of the collection period. This
                 element may be empty.</r:Content>
-            <r:Content>EQB_UI_Label: Data collection period</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.7.4</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -716,7 +718,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Either 'start', 'end' or 'single' to indicate the type of date
                 attribute</r:Content>
-            <r:Content>EQB_UI_Label: Data collection period</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.7.1/1.3.7.2/1.3.7.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -734,7 +736,7 @@ ________________________________________________________________________________
             <r:Content>Usage: Ideally YYYY-MM-DDThh:mm:ssZ format, but can accept YYYY-MM-DD,
                 YYYY-MM or YYYY as date attribute. If there are multiple end dates, use the
                 last.</r:Content>
-            <r:Content>EQB_UI_Label: Data collection period</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.7.1/1.3.7.2/1.3.7.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -750,7 +752,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The cycle/wave of the data collection</r:Content>
-			<r:Content>EQB_UI_Label: Data collection period</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -770,7 +772,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Countries relevant to the study area</r:Content>
-            <r:Content>EQB_UI_Label: Country</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -822,7 +824,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Contains the Analysis Unit CV item in the local language.</r:Content>
-            <r:Content>EQB_UI_Label: Analysis unit</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -873,6 +875,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Use the string "DDI Analysis Unit" regardless of language.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -909,7 +912,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Description of population or other elements studied or measured (freetext).</r:Content>
-            <r:Content>EQB_UI_Label: Universe</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.4</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -926,7 +929,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Language of the Universe item. ISO 639-1 codes are strongly
                 encouraged to be used.</r:Content>
-            <r:Content>EQB_UI_Label: None</r:Content>
             <r:Content>CMM_Mapping: 1.3.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -947,7 +949,7 @@ ________________________________________________________________________________
                 in Europe except for those residing on U.S. Military bases".
                 In this case the value would be changed to "false".
                 In DDI-C, attribute clusion states the inclusion/exclusion with values "I" and "E" respectively.</r:Content>
-            <r:Content>EQB_UI_Label: Universe</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.4.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -967,7 +969,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Contains the Time Method CV item in the local language</r:Content>
-            <r:Content>EQB_UI_Label: Time dimension</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1018,6 +1020,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Use the string "DDI Time Method" regardless of language.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.1.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1055,7 +1058,7 @@ ________________________________________________________________________________
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Contains the Sampling Procedure CV item in the local language and/or a
                 freetext description in the local language</r:Content>
-            <r:Content>EQB_UI_Label: Sampling procedure</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1107,6 +1110,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Use the string "DDI Sampling Procedure" regardless of
                 language.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.2.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1144,7 +1148,7 @@ ________________________________________________________________________________
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Contains the Mode of Collection CV item in the local
                 language.</r:Content>
-            <r:Content>EQB_UI_Label: Data collection mode</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1196,6 +1200,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Use the string "DDI Mode of Collection" regardless of
                 language.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1233,7 +1238,7 @@ ________________________________________________________________________________
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Contains the Type of Instrument CV item in the local
                 language.</r:Content>
-            <r:Content>EQB_UI_Label: Type of instrument</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 5.3.1.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1285,6 +1290,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Use the string "DDI Type of Instrument" regardless of
                 language.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 5.3.1.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1324,7 +1330,7 @@ ________________________________________________________________________________
                 data that the SP wants to send. SPs need to concatenate the information for
                 'restrctn' the way they want it to appear in the EQB, if they use data from
                 different elements e.g.specPerm, restrctn, avlStatus etc. </r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.4.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1362,7 +1368,7 @@ ________________________________________________________________________________
             <r:Content>Usage: Controlled description of the data access (open access vs. restricted access).
                 EQB will use the COAR Access Rights vocabulary https://vocabularies.coar-repositories.org/access_rights/.
                 Only the codes "restricted access" and "open access" will be used.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1380,6 +1386,7 @@ ________________________________________________________________________________
             <r:Content>Usage: When the conditions element is used for vocabulary
                   'COAR Access Right Vocabulary', then use this vocabulary name
                   'COAR Access Right Vocabulary' in this field.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 1.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1399,7 +1406,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The citation requirement text</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1432,7 +1439,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The text for requiring the data user to inform the archive of their data usage.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1468,7 +1475,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: Language-specific name of file </r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 4.2.2</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1484,7 +1491,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Identifier of file </r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1501,7 +1508,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
                 strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
             <r:Content>CMM_Mapping: 4.2.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1520,7 +1526,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The ID of the variable group</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1536,7 +1542,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Type of the variable group.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1552,7 +1558,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Identifiers of the variables belonging to this variable group.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1569,7 +1575,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The label of the variable group</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 6.1.2.4</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1586,7 +1592,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
 			<r:Content>CMM_Mapping: 6.1.2.4.2</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1605,7 +1610,7 @@ ________________________________________________________________________________
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The Identifier of the variable</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1621,7 +1626,7 @@ ________________________________________________________________________________
             <r:Content>Required: Mandatory</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The name of the variable.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 4.3.1.2</r:Content>
         </r:Description>
     </pr:Used>
@@ -1630,7 +1635,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The indicator if the variable is weight ('wgt') or not ('not-wgt').</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 4.3.1.9</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1646,7 +1651,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The file name identifiers of the files containing this variable</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1663,7 +1668,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The label of the variable.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 4.3.1.3</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1680,7 +1685,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
                 strongly encouraged to be used </r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 4.3.1.3.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1700,7 +1704,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The prequestion text appearing before the actual question text</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.6</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1717,7 +1721,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.6.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1734,7 +1737,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The literal question item text.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.5</r:Content>
         </r:Description>
     </pr:Used>
@@ -1744,7 +1747,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.5.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1761,7 +1763,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The postquestion text appearing after the actual question text</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.6</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1778,7 +1780,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.6.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1795,7 +1796,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The instructions for the interviewer.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.7</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1812,7 +1813,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 6.1.1.7.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -1831,7 +1831,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type (integer/real) of individual valid value</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1847,7 +1847,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The individual valid value</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1863,7 +1863,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type (integer/real) of values in the range of valid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1879,7 +1879,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The lowest value in the range of valid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 6.2.1.1.6.1/6.2.2.4</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1895,7 +1895,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The highest value in the range of valid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 6.2.1.1.6.2/6.2.2.5</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1911,7 +1911,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type (integer/real) of individual invalid value</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1927,7 +1927,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The individual invalid value</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1943,7 +1943,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type (integer/real) of values in the range of invalid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1959,7 +1959,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The lowest value in the range of invalid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1975,7 +1975,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The highest value in the range of invalid values</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -1995,7 +1995,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The value of the statistical measure</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping:  4.3.3.1.4/4.3.3.2.4/4.3.3.3.4/4.3.3.4.4/None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2010,8 +2010,9 @@ ________________________________________________________________________________
         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The type of statistical measure: minimum, maximum, mean, standard deviation, median, mode, valid cases or invalid cases.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>Usage: The type of statistical measure: minimum, maximum, mean, standard deviation, median,
+                mode, valid cases or invalid cases.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 4.3.3.1/4.3.3.2/4.3.3.3/4.3.3.4/None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2030,8 +2031,9 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: This element serves two use cases: 1) Providing additional information about the variable, 2) Describing the variable when it is not derived from a question.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>Usage: This element serves two use cases: 1) Providing additional information about the variable,
+                2) Describing the variable when it is not derived from a question.</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2048,7 +2050,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
 			<r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2067,7 +2068,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage:  The indicator if the category represents a missing value ('Y') or not ('N').</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: 6.2.1.1.8.3</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2084,7 +2085,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: No</r:Content>
             <r:Content>Usage: The value related to the category.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.2.1.1.7</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2101,7 +2102,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The label of the category</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 6.2.1.1.8</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2118,7 +2119,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 6.2.1.1.8.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2135,7 +2135,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The value of the statistical measure for the category.</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2151,7 +2151,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type of the statistical measure for the category e.g. 'freq' for frequency</r:Content>
-            <r:Content>EQB_UI_Label: XXXXXXXXX</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
             <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
@@ -2171,7 +2171,7 @@ ________________________________________________________________________________
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
             <r:Content>Usage: The concept related to the variable.</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: 4.3.2.1 / 6.1.1.10 / 7.3</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2188,7 +2188,6 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The language of the content of the element. ISO 639-1 codes are
 				strongly encouraged to be used</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: 7.3.1</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2204,7 +2203,7 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The name of the vocabulary</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
+            <r:Content>EQB_UI_Label: TBD when UI ready</r:Content>
 			<r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
 		<pr:Instructions>
@@ -2220,7 +2219,6 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The URI of the vocabulary</r:Content>
-            <r:Content>EQB_UI_Label: TBD</r:Content>
 			<r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
 		<pr:Instructions>
