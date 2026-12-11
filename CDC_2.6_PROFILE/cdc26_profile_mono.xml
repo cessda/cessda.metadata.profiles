@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--____________________________________________________________________________________
-© Copyright 2020, CESSDA ERIC
+© Copyright 2026, CESSDA ERIC
 Licence: This document is issued under a CC BY licence (https://creativecommons.org/licenses/by/4.0/)
 Author: Darren Bell - UK Data Service, Katja Moilanen - FSD
 Created: 2023-06-10
-Version: v2.1.0
-Change summary from v2.0.0: See https://github.com/cessda/cessda.metadata.profiles/blob/main/CHANGELOG.md
-Last modified: 2025-12-09 Katja Moilanen
+Version: v3.0.0
+Change summary from v2.1.0: See https://github.com/cessda/cessda.metadata.profiles/blob/main/CHANGELOG.md
+Last modified: 2026-12-14 Katja Moilanen
 ____________________________________________________________________________________
 -->
 <pr:DDIProfile xmlns:r="ddi:reusable:3_2" xmlns:xhtml="http://www.w3.org/1999/xhtml"
     xmlns:pr="ddi:ddiprofile:3_2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="ddi:ddiprofile:3_2 https://ddialliance.org/Specification/DDI-Lifecycle/3.2/XMLSchema/ddiprofile.xsd"
-    versionDate="2025-12-09">
+    versionDate="2026-12-14">
     <r:Agency>CESSDA</r:Agency>
     <r:ID>CDC_DDI26_MONOLINGUAL_PROFILE</r:ID>
-    <r:Version>2.1.0</r:Version>
+    <r:Version>3.0.0</r:Version>
     <r:VersionResponsibility>Katja Moilanen - FSD</r:VersionResponsibility>
     <pr:DDIProfileName>
         <r:String>CESSDA DATA CATALOGUE (CDC) DDI2.6 MONOLINGUAL PROFILE</r:String>
@@ -570,51 +570,56 @@ ________________________________________________________________________________
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Subject classifcation term for the study in the local language. Use
-                descriptive terms from https://vocabularies.cessda.eu/vocabulary/TopicClassification
-                if possible but other vocabularies are permitted.</r:Content>
-            <r:Content>CDC_UI_Label: Topics</r:Content>
-            <r:Content>CMM_Mapping: 1.2.2.1</r:Content>
+            <r:Content>Usage: This element serves two use cases: 1) Subject classification term for the study in the
+                local language. Use descriptive terms from https://vocabularies.cessda.eu/vocabulary/TopicClassification
+                if possible but other vocabularies are permitted. 2) Thematic collections in CDC.
+                Use terms from https://vocabularies.cessda.eu/vocabulary/CESSDADataCatalogueCollections?lang=en .
+                Please do not use terms "CESSDA" or "ODISSEI" appearing in the 1.0.0 and 1.1.0 versions of this vocabulary.</r:Content>
+            <r:Content>CDC_UI_Label: Topics / Collections</r:Content>
+            <r:Content>CMM_Mapping: 1.2.2.1 / None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+  		  <Constraints>
+      		  <RecommendedNodeConstraint/>
+  	  	</Constraints>
+  	  	]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:topcClas/@vocab" defaultValue="CESSDA Topic Classification" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The name of the used vocabulary. If possible, use "CESSDA Topic Classification" (regardless of language)
-                but other vocabularies are also permitted.</r:Content>
-            <r:Content>CMM_Mapping: 1.2.2.2</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. For use case1) If possible, use "CESSDA Topic Classification" (regardless of
+                language) but other vocabularies are also permitted.
+                For use case 2) only "CESSDA Data Catalogue Collections" is allowed</r:Content>
+            <r:Content>CMM_Mapping: 1.2.2.2 / None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+    		<Constraints>
+                <RecommendedNodeConstraint/>
+  		  </Constraints>
+  		  ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:topcClas/@vocabURI" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The URL of the CV version that is being used e.g.
+            <r:Content>Usage: The URL of the CV version that is being used. For the use case 1) subject classification e.g.
                 https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:TopicClassification:4.2 or
-                https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .</r:Content>
+                https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .
+                For the use case 2) CDC Thematic Collections only URLs of CESSDA Data Catalogue Collections vocabulary are allowed
+                e.g. https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:CESSDADataCatalogueCollections:1.1.0</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.4</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+  		  <Constraints>
+                <RecommendedNodeConstraint/>
+  		  </Constraints>
+  		  ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->

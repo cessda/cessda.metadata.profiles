@@ -11,15 +11,17 @@ Each profile is versioned independently so the following contains discrete chang
 05. DDI CDC 2.6 Profile
 06. DDI CDC 2.6 Monolingual Profile
 07. DDI CDC 3.2 Profile
-08. DDI CDC 3.3 Profile
-09. DDI EQB 2.5 Profile
+08. DDI CDC 3.3 Profile - deprecated 9-Dec-2026
+09. DDI EQB 2.5 Profile - deprecated 9-Dec-2026
 10. DDI EQB 2.5 Profile - deprecated 31-Aug-2023
 11. DDI EQB 3.2 Profile - deprecated 31-Aug-2023
 12. XSL Stylesheet - converts DDI Profile into HTML documentation
   
-## DDI CDC 1.2.2 Profile
+## DDI CDC 1.2.2 Profile - DEPRECATED 9-Dec-2026
 
-### 2024-12-09 [v3.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/blob/main/CDC_1.2.2_PROFILE/cdc_122_profile.xml)
+- CESSDA no longer supports DDI Codebook 1.2.2
+
+### 2025-12-09 [v3.1.0](https://github.com/cessda/cessda.metadata.profiles/blob/main/CDC_1.2.2_PROFILE/cdc_122_profile.xml)
 - Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
 - Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
 - Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
@@ -154,9 +156,11 @@ Minor changes to usage notes.
 
 ***
 
-## DDI CDC 1.2.2 Monolingual Profile
+## DDI CDC 1.2.2 Monolingual Profile - DEPRECATED 9-Dec-2026
 
-### 2024-12-09 [v3.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/blob/main/CDC_1.2.2_PROFILE/cdc_122_profile_mono.xml)
+- CESSDA no longer supports DDI Codebook 1.2.2
+
+### 2025-12-09 [v3.1.0](https://github.com/cessda/cessda.metadata.profiles/blob/main/CDC_1.2.2_PROFILE/cdc_122_profile_mono.xml)
 - Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
 - Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
 - Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
@@ -223,13 +227,19 @@ Minor changes to usage notes.
 
 ## DDI CDC 2.5 Profile
 
-### 2024-12-09 [v3.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.5_PROFILE/cdc25_profile.xml)
-Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
-Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
-Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
-Fixed issue [213] (https://github.com/cessda/cessda.metadata.profiles/issues/213)
-Fixed issue [243] (https://github.com/cessda/cessda.metadata.profiles/issues/243)
-Fixed issue [248] (https://github.com/cessda/cessda.metadata.profiles/issues/248)
+### 2026-12-14 [v3.2.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.5_PROFILE/cdc25_profile.xml)
+- Fixed issue [283] (https://github.com/cessda/cessda.metadata.profiles/issues/283)
+- Fixed issue [251] (https://github.com/cessda/cessda.metadata.profiles/issues/251)
+- Fixed issue [278] (https://github.com/cessda/cessda.metadata.profiles/issues/278)
+- Fixed issue [276] (https://github.com/cessda/cessda.metadata.profiles/issues/276)
+
+### 2025-12-09 [v3.1.0](https://github.com/cessda/cessda.metadata.profiles/tree/3.1.0/CDC_2.5_PROFILE/cdc25_profile.xml)
+- Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
+- Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
+- Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
+- Fixed issue [213] (https://github.com/cessda/cessda.metadata.profiles/issues/213)
+- Fixed issue [243] (https://github.com/cessda/cessda.metadata.profiles/issues/243)
+- Fixed issue [248] (https://github.com/cessda/cessda.metadata.profiles/issues/248)
 
 ### 2024-11-14 [v3.0.0](https://github.com/cessda/cessda.metadata.profiles/tree/3.0.0/CDC_2.5_PROFILE/cdc25_profile.xml)
 
@@ -362,13 +372,19 @@ Minor changes to usage notes.
 
 ## DDI CDC 2.5 Monolingual Profile
 
-### 2024-12-09 [v3.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.5_PROFILE/cdc25_profile_mono.xml)
-Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
-Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
-Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
-Fixed issue [213] (https://github.com/cessda/cessda.metadata.profiles/issues/213)
-Fixed issue [243] (https://github.com/cessda/cessda.metadata.profiles/issues/243)
-Fixed issue [248] (https://github.com/cessda/cessda.metadata.profiles/issues/248)
+### 2026-12-14 [v3.2.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.5_PROFILE/cdc25_profile_mono.xml)
+- Fixed issue [283] (https://github.com/cessda/cessda.metadata.profiles/issues/283)
+- Fixed issue [251] (https://github.com/cessda/cessda.metadata.profiles/issues/251)
+- Fixed issue [278] (https://github.com/cessda/cessda.metadata.profiles/issues/278)
+- Fixed issue [276] (https://github.com/cessda/cessda.metadata.profiles/issues/276)
+
+### 2025-12-09 [v3.1.0](https://github.com/cessda/cessda.metadata.profiles/tree/3.1.0/CDC_2.5_PROFILE/cdc25_profile_mono.xml)
+- Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
+- Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
+- Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
+- Fixed issue [213] (https://github.com/cessda/cessda.metadata.profiles/issues/213)
+- Fixed issue [243] (https://github.com/cessda/cessda.metadata.profiles/issues/243)
+- Fixed issue [248] (https://github.com/cessda/cessda.metadata.profiles/issues/248)
 
 ### 2024-11-14 [v3.0.0](https://github.com/cessda/cessda.metadata.profiles/tree/3.0.0/CDC_2.5_PROFILE/cdc25_profile_mono.xml)
 
@@ -428,7 +444,16 @@ Minor changes to usage notes.
 
 ## DDI CDC 2.6 Profile
 
-### 2025-12-09 [v2.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.6_PROFILE/cdc26_profile.xml)
+### 2026-12-14 [v3.0.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.6_PROFILE/cdc26_profile.xml)
+
+- Fixed issue [283] (https://github.com/cessda/cessda.metadata.profiles/issues/283)
+- Fixed issue [251] (https://github.com/cessda/cessda.metadata.profiles/issues/251)
+- Fixed issue [278] (https://github.com/cessda/cessda.metadata.profiles/issues/278)
+- Fixed issue [276] (https://github.com/cessda/cessda.metadata.profiles/issues/276)
+- Fixed issue [266] (https://github.com/cessda/cessda.metadata.profiles/issues/266)
+
+
+### 2025-12-09 [v2.1.0](https://github.com/cessda/cessda.metadata.profiles/tree/2.1.0/CDC_2.6_PROFILE/cdc26_profile.xml)
 - Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
 - Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
 - Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
@@ -466,7 +491,15 @@ Minor changes to usage notes.
 
 ## DDI CDC 2.6 Monolingual Profile
 
-### 2025-12-09 [v2.1.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.6_PROFILE/cdc26_profile_mono.xml)
+### 2026-12-14 [v3.0.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/CDC_2.6_PROFILE/cdc26_profile.xml)
+
+- Fixed issue [283] (https://github.com/cessda/cessda.metadata.profiles/issues/283)
+- Fixed issue [251] (https://github.com/cessda/cessda.metadata.profiles/issues/251)
+- Fixed issue [278] (https://github.com/cessda/cessda.metadata.profiles/issues/278)
+- Fixed issue [276] (https://github.com/cessda/cessda.metadata.profiles/issues/276)
+- Fixed issue [266] (https://github.com/cessda/cessda.metadata.profiles/issues/266)
+
+### 2025-12-09 [v2.1.0](https://github.com/cessda/cessda.metadata.profiles/tree/2.1.0/CDC_2.6_PROFILE/cdc26_profile_mono.xml)
 - Fixed issue [260] (https://github.com/cessda/cessda.metadata.profiles/issues/260)
 - Fixed issue [262] (https://github.com/cessda/cessda.metadata.profiles/issues/262)
 - Fixed issue [235] (https://github.com/cessda/cessda.metadata.profiles/issues/235)
@@ -598,7 +631,16 @@ Minor changes to usage notes.
 
 ## DDI EQB 2.5 Profile
 
-### 2024-11-25 [v1.0.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/EQB_2.5_PROFILE)
+### 2026-12-14 [v2.0.0 CURRENT](https://github.com/cessda/cessda.metadata.profiles/tree/main/EQB_2.5_PROFILE/eqb25_profile.xml)
+
+- Fixed issue [287](https://github.com/cessda/cessda.metadata.profiles/issues/287)
+- Fixed issue [284](https://github.com/cessda/cessda.metadata.profiles/issues/284)
+- Fixed issue [280](https://github.com/cessda/cessda.metadata.profiles/issues/280)
+- Fixed issue [274](https://github.com/cessda/cessda.metadata.profiles/issues/274)
+- Fixed issue [272](https://github.com/cessda/cessda.metadata.profiles/issues/272)
+- Fixed issue [267](https://github.com/cessda/cessda.metadata.profiles/issues/267)
+
+### 2024-11-25 [v1.0.0](https://github.com/cessda/cessda.metadata.profiles/tree/1.0.0/EQB_2.5_PROFILE/eqb25_profile.xml)
 
 - First release
 - Fixed issue [211](https://github.com/cessda/cessda.metadata.profiles/issues/211)
