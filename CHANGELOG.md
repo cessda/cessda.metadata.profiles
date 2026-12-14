@@ -4,15 +4,15 @@ All notable changes to the CESSDA Metadata Profiles and associated resources  - 
 
 Each profile is versioned independently so the following contains discrete changelogs for the following:
 
-01. DDI CDC 1.2.2 Profile
-02. DDI CDC 1.2.2 Monolingual Profile
+01. DDI CDC 1.2.2 Profile - deprecated 9-Dec-2026
+02. DDI CDC 1.2.2 Monolingual Profile - deprecated 9-Dec-2026
 03. DDI CDC 2.5 Profile
 04. DDI CDC 2.5 Monolingual Profile
 05. DDI CDC 2.6 Profile
 06. DDI CDC 2.6 Monolingual Profile
 07. DDI CDC 3.2 Profile
-08. DDI CDC 3.3 Profile - deprecated 9-Dec-2026
-09. DDI EQB 2.5 Profile - deprecated 9-Dec-2026
+08. DDI CDC 3.3 Profile
+09. DDI EQB 2.5 Profile
 10. DDI EQB 2.5 Profile - deprecated 31-Aug-2023
 11. DDI EQB 3.2 Profile - deprecated 31-Aug-2023
 12. XSL Stylesheet - converts DDI Profile into HTML documentation
