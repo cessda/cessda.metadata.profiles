@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--____________________________________________________________________________________
-© Copyright 2020, CESSDA ERIC
+© Copyright 2026, CESSDA ERIC
 Licence: This document is issued under a CC BY licence (https://creativecommons.org/licenses/by/4.0/)
 Author: Darren Bell - UK Data Service, Katja Moilanen - FSD
 Created: 2023-06-10
-Version: v2.1.0
-Change summary from v2.0.0: See https://github.com/cessda/cessda.metadata.profiles/blob/main/CHANGELOG.md
-Last modified: 2025-12-09 Katja Moilanen
+Version: v3.0.0
+Change summary from v2.1.0: See https://github.com/cessda/cessda.metadata.profiles/blob/main/CHANGELOG.md
+Last modified: 2026-12-14 Katja Moilanen
 ____________________________________________________________________________________
 -->
 <pr:DDIProfile xmlns:r="ddi:reusable:3_2" xmlns:xhtml="http://www.w3.org/1999/xhtml"
     xmlns:pr="ddi:ddiprofile:3_2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="ddi:ddiprofile:3_2 https://ddialliance.org/Specification/DDI-Lifecycle/3.2/XMLSchema/ddiprofile.xsd"
-    versionDate="2025-12-09">
+    versionDate="2026-12-14">
     <r:Agency>CESSDA</r:Agency>
     <r:ID>CDC_DDI26_MONOLINGUAL_PROFILE</r:ID>
-    <r:Version>2.1.0</r:Version>
+    <r:Version>3.0.0</r:Version>
     <r:VersionResponsibility>Katja Moilanen - FSD</r:VersionResponsibility>
     <pr:DDIProfileName>
         <r:String>CESSDA DATA CATALOGUE (CDC) DDI2.6 MONOLINGUAL PROFILE</r:String>
@@ -44,26 +44,26 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_6 https://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/@xsi:schemaLocation" defaultValue="ddi:codebook:2_6 https://ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: System-required information - nearly always "ddi:codebook:2_6
-                https://www.ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd"</r:Content>
+                https://ddialliance.org/Specification/DDI-Codebook/2.6/XMLSchema/codebook.xsd"</r:Content>
             <r:Content>CMM_Mapping: 11.2.1</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -80,10 +80,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:titlStmt/ddi:titl" isRequired="true">
@@ -110,10 +110,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:titlStmt/ddi:IDNo" isRequired="true">
@@ -165,10 +165,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@affiliation" isRequired="false">
@@ -182,10 +182,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@agentIdentifier" isRequired="false">
@@ -198,10 +198,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@typeOfAgentIdentifier" isRequired="false">
@@ -209,16 +209,16 @@ ________________________________________________________________________________
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: The type of the PID. If the PID is documented, the type of the PID
-			    should be documented, too</r:Content>
+                should be documented, too</r:Content>
             <r:Content>CDC_UI_Label: Creator</r:Content>
             <r:Content>CMM_Mapping: 2.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/@isPersistentIdentifier" isRequired="false">
@@ -232,10 +232,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink" isRequired="false">
@@ -251,10 +251,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink/@URI" isRequired="false">
@@ -283,10 +283,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:rspStmt/ddi:AuthEnty/ddi:ExtLink/@title" isRequired="false">
@@ -300,10 +300,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -326,10 +326,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-		    <Constraints>
-			    <OptionalNodeConstraint/>
-		    </Constraints>
-		    ]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
        </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:prodStmt/ddi:grantNo/@agency" isRequired="false">
@@ -358,10 +358,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-		    <Constraints>
-			    <OptionalNodeConstraint/>
-		    </Constraints>
-		    ]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -389,10 +389,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -410,10 +410,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:distStmt/ddi:distDate/@date" isRequired="false">
@@ -424,9 +424,9 @@ ________________________________________________________________________________
                 'YYYY-MM-DD', 'YYYY-MM' or 'YYYY' as date format.
                 It is strongly recommended to provide the full date to allow
                 sorting by publication date in CDC.
-				If this date is in the future (data embargo end date), CDC will try to read
-				the publication date for CDC from ddi:codeBook/ddi:docDscr/ddi:citation/ddi:distStmt/ddi:distDate/@date
-				(metadata publication date).</r:Content>
+                If this date is in the future (data embargo end date), CDC will try to read
+                the publication date for CDC from ddi:codeBook/ddi:docDscr/ddi:citation/ddi:distStmt/ddi:distDate/@date
+                (metadata publication date).</r:Content>
             <r:Content>CDC_UI_Label: Publication year</r:Content>
             <r:Content>CMM_Mapping: 1.1.9</r:Content>
         </r:Description>
@@ -454,32 +454,32 @@ ________________________________________________________________________________
         <pr:Instructions>
             <r:Content><![CDATA[
             <Constraints>
-	            <OptionalNodeConstraint/>
-	        </Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
         ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-	<!--****************************************************************************************-->
+    <!--****************************************************************************************-->
     <!--SERIES INFORMATION-->
     <!--****************************************************************************************-->
-	<pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/@URI" isRequired="false">
-		<r:Description>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/@URI" isRequired="false">
+        <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: URI to the series description page in the SPs web page</r:Content>
             <r:Content>CDC_UI_Label: Series</r:Content>
-			<r:Content>CMM_Mapping: None</r:Content>
+            <r:Content>CMM_Mapping: None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
-	</pr:Used>
-	<pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/ddi:serName" isRequired="false">
-		 <r:Description>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/ddi:serName" isRequired="false">
+         <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
@@ -489,14 +489,14 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
-	</pr:Used>
-	<pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/ddi:serInfo" isRequired="false">
-	 <r:Description>
+    </pr:Used>
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:citation/ddi:serStmt/ddi:serInfo" isRequired="false">
+     <r:Description>
             <r:Content>Required: Optional</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
@@ -506,12 +506,12 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
-	</pr:Used>
+    </pr:Used>
     <!--****************************************************************************************-->
     <!--SUBJECTS AND KEYWORDS-->
     <!--****************************************************************************************-->
@@ -526,10 +526,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:keyword/@vocab" defaultValue="ELSST" fixedValue="false" isRequired="false">
@@ -543,10 +543,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:keyword/@vocabURI" isRequired="false">
@@ -559,10 +559,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:topcClas" isRequired="false">
@@ -570,51 +570,56 @@ ________________________________________________________________________________
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Content element</r:Content>
             <r:Content>ElementRepeatable: Yes</r:Content>
-            <r:Content>Usage: Subject classifcation term for the study in the local language. Use
-                descriptive terms from https://vocabularies.cessda.eu/vocabulary/TopicClassification
-                if possible but other vocabularies are permitted.</r:Content>
-            <r:Content>CDC_UI_Label: Topics</r:Content>
-            <r:Content>CMM_Mapping: 1.2.2.1</r:Content>
+            <r:Content>Usage: This element serves two use cases: 1) Subject classification term for the study in the
+                local language. Use descriptive terms from https://vocabularies.cessda.eu/vocabulary/TopicClassification
+                if possible but other vocabularies are permitted. 2) Thematic collections in CDC.
+                Use terms from https://vocabularies.cessda.eu/vocabulary/CESSDADataCatalogueCollections?lang=en .
+                Please do not use terms "CESSDA" or "ODISSEI" appearing in the 1.0.0 and 1.1.0 versions of this vocabulary.</r:Content>
+            <r:Content>CDC_UI_Label: Topics / Collections</r:Content>
+            <r:Content>CMM_Mapping: 1.2.2.1 / None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:topcClas/@vocab" defaultValue="CESSDA Topic Classification" fixedValue="false" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The name of the used vocabulary. If possible, use "CESSDA Topic Classification" (regardless of language)
-                but other vocabularies are also permitted.</r:Content>
-            <r:Content>CMM_Mapping: 1.2.2.2</r:Content>
+            <r:Content>Usage: The name of the used vocabulary. For the use case 1) If possible, use "CESSDA Topic Classification"
+                (regardless of language) but other vocabularies are also permitted.
+                For the use case 2) only "CESSDA Data Catalogue Collections" is allowed</r:Content>
+            <r:Content>CMM_Mapping: 1.2.2.2 / None</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:subject/ddi:topcClas/@vocabURI" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
-            <r:Content>Usage: The URL of the CV version that is being used e.g.
+            <r:Content>Usage: The URL of the CV version that is being used. For the use case 1) subject classification e.g.
                 https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:TopicClassification:4.2 or
-                https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .</r:Content>
+                https://vocabularies.cessda.eu/v2/vocabularies/TopicClassification/4.2.3?languageVersion=en-4.2.3 .
+                For the use case 2) CDC Thematic Collections only URLs of CESSDA Data Catalogue Collections vocabulary are allowed
+                e.g. https://vocabularies.cessda.eu/urn/urn:ddi:int.cessda.cv:CESSDADataCatalogueCollections:1.1.0</r:Content>
             <r:Content>CMM_Mapping: 1.2.2.4</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -645,10 +650,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:collDate/@event" isRequired="false">
@@ -680,10 +685,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -700,10 +705,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:nation/@abbr" isRequired="false">
@@ -716,10 +721,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -737,10 +742,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
@@ -749,15 +754,15 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Analysis Unit Controlled Vocabulary "Code value" that is the same across
                 languages. E.g if the 'ddi:anlyUnit/ddi:concept' element is 'Kotitalous' for Finnish, the value of this attribute is
-				'Household'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit .</r:Content>
+                'Household'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:AnalysisUnit .</r:Content>
             <r:Content>CMM_Mapping: 1.3.5.1</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept/@vocab" defaultValue="DDI Analysis Unit" fixedValue="true" isRequired="false">
@@ -769,10 +774,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:anlyUnit/ddi:concept/@vocabURI" isRequired="false">
@@ -786,10 +791,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -806,10 +811,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:universe/@clusion" isRequired="false">
@@ -827,13 +832,13 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-	<!--****************************************************************************************-->
+    <!--****************************************************************************************-->
     <!--KIND OF DATA-->
     <!--****************************************************************************************-->
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:stdyInfo/ddi:sumDscr/ddi:dataKind" isRequired="false">
@@ -848,10 +853,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -869,10 +874,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
@@ -887,10 +892,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept/@vocab" defaultValue="DDI Time Method" fixedValue="true" isRequired="false">
@@ -902,10 +907,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:timeMeth/ddi:concept/@vocabURI" isRequired="false">
@@ -919,10 +924,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -939,10 +944,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept" isRequired="false">
@@ -957,10 +962,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
@@ -975,10 +980,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept/@vocab" defaultValue="DDI Sampling Procedure" fixedValue="true" isRequired="false">
@@ -991,10 +996,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:sampProc/ddi:concept/@vocabURI" isRequired="false">
@@ -1008,10 +1013,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -1029,10 +1034,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept/@vocabInstanceCodeTerm" isRequired="false">
@@ -1041,15 +1046,15 @@ ________________________________________________________________________________
             <r:Content>ElementType: Attribute</r:Content>
             <r:Content>Usage: Mode of Collection Controlled Vocabulary "Code value" that is the same
                 across languages. e.g if the 'ddi:collMode/ddi:concept' element is 'Haastattelu' for Finnish, the value of this attribute
-				is  'Interview'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection </r:Content>
+                is  'Interview'. See example at https://vocabularies.cessda.eu/urn/urn:ddi:int.ddi.cv:ModeOfCollection </r:Content>
             <r:Content>CMM_Mapping: 1.3.6.4.1</r:Content>
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept/@vocab" defaultValue="DDI Mode of Collection" fixedValue="true" isRequired="false">
@@ -1062,10 +1067,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:method/ddi:dataColl/ddi:collMode/ddi:concept/@vocabURI" isRequired="false">
@@ -1079,10 +1084,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -1102,13 +1107,13 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-	<!--****************************************************************************************-->
+    <!--****************************************************************************************-->
     <!--ACCESS CATEGORY - OPEN OR RESTRICTED-->
     <!--****************************************************************************************-->
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:dataAccs/ddi:typeOfAccess" isRequired="false">
@@ -1124,10 +1129,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:dataAccs/ddi:typeOfAccess/@vocab" defaultValue="COAR Access Right Vocabulary" fixedValue="false" isRequired="false">
@@ -1141,10 +1146,10 @@ ________________________________________________________________________________
         </r:Description>
        <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -1176,10 +1181,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<RecommendedNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <RecommendedNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <!--****************************************************************************************-->
@@ -1196,10 +1201,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/@xml:lang" isRequired="false">
@@ -1213,10 +1218,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:titlStmt/ddi:titl" isRequired="false">
@@ -1230,10 +1235,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:titlStmt/ddi:IDNo" isRequired="false">
@@ -1247,10 +1252,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:titlStmt/ddi:IDNo/@agency" isRequired="false">
@@ -1282,13 +1287,13 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
-	<pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:distStmt/ddi:distDate/@date" isRequired="false">
+    <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:distStmt/ddi:distDate/@date" isRequired="false">
         <r:Description>
             <r:Content>Required: Recommended</r:Content>
             <r:Content>ElementType: Attribute</r:Content>
@@ -1297,10 +1302,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-	        <Constraints>
+            <Constraints>
                 <RecommendedNodeConstraint/>
             </Constraints>
-	        ]]></r:Content>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
     <pr:Used xpath="/ddi:codeBook/ddi:stdyDscr/ddi:othrStdyMat/ddi:relPubl/ddi:citation/ddi:holdings/@URI" isRequired="false">
@@ -1314,10 +1319,10 @@ ________________________________________________________________________________
         </r:Description>
         <pr:Instructions>
             <r:Content><![CDATA[
-			<Constraints>
-				<OptionalNodeConstraint/>
-			</Constraints>
-			]]></r:Content>
+            <Constraints>
+                <OptionalNodeConstraint/>
+            </Constraints>
+            ]]></r:Content>
         </pr:Instructions>
     </pr:Used>
 </pr:DDIProfile>
